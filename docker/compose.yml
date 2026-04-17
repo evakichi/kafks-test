@@ -1,0 +1,6 @@
+services:
+  kafka:
+    image: apache/kafka
+    container_name: kafka
+    hostname: kafka
+
